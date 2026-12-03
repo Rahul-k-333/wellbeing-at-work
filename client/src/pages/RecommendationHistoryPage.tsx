@@ -1,6 +1,7 @@
 
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
+import { API_URL } from "../config";
 import axios from "axios";
 import {
   ArrowLeft,
@@ -15,7 +16,6 @@ import {
   RotateCcw,
 } from "lucide-react";
 
-const API_URL = "http://localhost:5000";
 
 type RecommendationStatus = "Pending" | "Saved" | "Completed";
 

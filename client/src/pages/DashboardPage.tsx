@@ -2,6 +2,8 @@ import { useEffect, useState } from "react";
 
 import { useNavigate } from "react-router-dom";
 
+import { API_URL } from "../config";
+
 import axios from "axios";
 
 import {
@@ -162,8 +164,6 @@ type ChartData = {
   workload: number;
 
 };
-
-const API_URL = "http://localhost:5000";
 
 function DashboardPage() {
 

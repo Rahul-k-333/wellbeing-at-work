@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
+import { API_URL } from "../config";
 import axios from "axios";
 import {
   ArrowLeft,
@@ -7,8 +8,6 @@ import {
   HeartPulse,
   Send,
 } from "lucide-react";
-
-const API_URL = "http://localhost:5000";
 
 function CheckInPage() {
   const navigate = useNavigate();
